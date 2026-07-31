@@ -1,0 +1,102 @@
+/* ====== RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ====== GLOBAL ====== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #f0f4f8 0%, #dbe9f4 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #002244;
+}
+
+/* ====== CONTAINER PRINCIPAL ====== */
+.login-container {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.login-container h1 {
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #003366;
+}
+
+/* ====== CAIXA DE LOGIN ====== */
+.login-box {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: left;
+}
+
+/* ====== FORM ====== */
+.login-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-box label {
+  font-weight: 600;
+  font-size: 16px;
+  color: #003366;
+}
+
+.login-box input {
+  padding: 14px 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccddee;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.login-box input:focus {
+  border-color: #0077cc;
+  box-shadow: 0 0 0 3px rgba(0,119,204,0.2);
+}
+
+/* ====== BOTÃO ENTRAR ====== */
+.btn-entrar {
+  display: block;
+  background: #0077cc;
+  color: white;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn-entrar:hover {
+  background: #005fa3;
+  transform: scale(1.03);
+}
+
+/* ====== RESPONSIVIDADE ====== */
+@media (max-width: 480px) {
+  .login-container h1 {
+    font-size: 22px;
+  }
+
+  .login-box {
+    padding: 20px 16px;
+  }
+
+  .btn-entrar {
+    font-size: 16px;
+    padding: 12px;
+  }
+}
